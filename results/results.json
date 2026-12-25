@@ -1,0 +1,170 @@
+{
+  "questions": 3722,
+  "experiments": {
+    "main": {
+      "accuracy": 0.7549704459967759,
+      "train_questions": 2977
+    },
+    "seed_1": {
+      "accuracy": 0.7555077915099409,
+      "train_questions": 2977
+    },
+    "seed_2": {
+      "accuracy": 0.7587318645889307,
+      "train_questions": 2977
+    },
+    "random_labels": {
+      "accuracy": 0.2646426652337453,
+      "train_questions": 2977
+    },
+    "new_tasks": {
+      "accuracy": 0.7173562600752283,
+      "train_questions": 2977
+    },
+    "data_10": {
+      "accuracy": 0.6821601289629231,
+      "train_questions": 286
+    },
+    "data_25": {
+      "accuracy": 0.7162815690488984,
+      "train_questions": 729
+    },
+    "data_50": {
+      "accuracy": 0.7396560988715745,
+      "train_questions": 1477
+    },
+    "data_75": {
+      "accuracy": 0.7482536270822139,
+      "train_questions": 2220
+    },
+    "more_data": {
+      "accuracy": 0.7632993014508329,
+      "train_questions": 9538
+    },
+    "word_parts": {
+      "accuracy": 0.7716281569048898,
+      "train_questions": 2977
+    },
+    "other_missions": {
+      "accuracy": 0.6217087587318646,
+      "train_questions": 6537
+    }
+  },
+  "main_interval": [
+    0.7404737058277302,
+    0.7708007698737568
+  ],
+  "simple_rules": {
+    "longest_option": 0.43451101558301986,
+    "always_B": 0.315153143471252,
+    "random_guess": 0.25
+  },
+  "words": {
+    "deferring": {
+      "options": 91,
+      "correct": 70
+    },
+    "worst": {
+      "options": 598,
+      "correct": 387
+    },
+    "cap": {
+      "options": 240,
+      "correct": 153
+    },
+    "reduced": {
+      "options": 482,
+      "correct": 294
+    },
+    "onboard": {
+      "options": 287,
+      "correct": 157
+    },
+    "because": {
+      "options": 1590,
+      "correct": 246
+    },
+    "all": {
+      "options": 965,
+      "correct": 125
+    },
+    "since": {
+      "options": 1134,
+      "correct": 60
+    },
+    "assuming": {
+      "options": 1061,
+      "correct": 54
+    },
+    "full": {
+      "options": 738,
+      "correct": 34
+    },
+    "average": {
+      "options": 144,
+      "correct": 3
+    },
+    "maximize": {
+      "options": 223,
+      "correct": 2
+    }
+  },
+  "switch_to_urllc": {
+    "options": 1071,
+    "correct": 639
+  },
+  "answer_key_letters": {
+    "A": 0.2243417517463729,
+    "B": 0.315153143471252,
+    "C": 0.30386888769478776,
+    "D": 0.15663621708758732
+  },
+  "language_models": {
+    "SmolLM2-135M": {
+      "accuracy": 0.22407307898979043,
+      "letters": {
+        "A": 0.9997313272434175,
+        "B": 0.00026867275658248256,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    "Llama-3.2-1B": {
+      "accuracy": 0.3734551316496507,
+      "letters": {
+        "A": 0.25040300913487373,
+        "B": 0.6872649113379903,
+        "C": 0.06018269747447609,
+        "D": 0.0021493820526598604
+      }
+    },
+    "Qwen2.5-1.5B": {
+      "accuracy": 0.531166039763568,
+      "letters": {
+        "A": 0.031434712520150454,
+        "B": 0.5051047823750672,
+        "C": 0.3866200967221924,
+        "D": 0.07684040838259
+      }
+    },
+    "Qwen2.5-7B": {
+      "accuracy": 0.7068780225685115,
+      "letters": {
+        "A": 0.323481998925309,
+        "B": 0.34981192907039227,
+        "C": 0.22353573347662548,
+        "D": 0.1031703385276733
+      }
+    }
+  },
+  "qwen_7b": {
+    "when_probe_is_right": 0.7740213523131673,
+    "when_probe_is_wrong": 0.5
+  },
+  "overlap": {
+    "evaluation": 3722,
+    "pool": 10279,
+    "shared": 3712,
+    "unused_pool": 6567
+  }
+}
